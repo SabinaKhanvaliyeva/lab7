@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial</title>
+</head>
+<body>
+
+<input type="number" id="number">
+
+<button onclick="calculateFactorial()">
+    Hesabla
+</button>
+
+<p id="result"></p>
+
+<script>
+
+function calculateFactorial() {
+
+    let number = Number(document.getElementById("number").value);
+
+    let factorial = 1;
+
+    for(let i = 1; i <= number; i++) {
+
+        factorial = factorial * i;
+    }
+
+    document.getElementById("result").innerText = factorial;
+}
+
+</script>
+
+</body>
+</html>
